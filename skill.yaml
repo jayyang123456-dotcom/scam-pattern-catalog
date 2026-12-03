@@ -1,0 +1,5 @@
+name: "scam_pattern_catalog"
+title: "诈骗套路图鉴（防骗手册）"
+description: "Catalog of scam patterns by category with red flags and countermeasures; use whenever something suspicious contacts the user or the business, to warn first, verify the pattern, and collect evidence before replying or paying."
+category: "Work and knowledge"
+include_in_prompt: true
